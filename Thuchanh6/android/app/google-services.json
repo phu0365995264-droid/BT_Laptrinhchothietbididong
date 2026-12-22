@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "51196227530",
+    "firebase_url": "https://lab6-user-mgmt-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "lab6-user-mgmt",
+    "storage_bucket": "lab6-user-mgmt.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:51196227530:android:a9d9f6be77e549d20be933",
+        "android_client_info": {
+          "package_name": "com.example.lab6_user_mgmt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_9O49DQ0OkL_sQcY7F1iVea1fzSQ-YlQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
